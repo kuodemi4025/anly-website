@@ -2519,6 +2519,7 @@
       "title": "4 Things to Do When You Get a Missed Check-In Alert",
       "readTime": "1 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/88-missed-check-in-steps.png",
       "blocks": [
         {
           "kind": "step",
@@ -2586,6 +2587,7 @@
       "title": "5 Winter Safety Tips for Seniors Living Alone",
       "readTime": "1 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/87-cold-wave-warm-things.png",
       "blocks": [
         {
           "kind": "step",
@@ -2728,6 +2730,7 @@
       "title": "7 Things to Do Before Traveling Solo to a Remote Country",
       "readTime": "1 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/49-trail-start-guide.png",
       "blocks": [
         {
           "kind": "step",
@@ -2771,6 +2774,7 @@
       "title": "5 Things to Tell Your Carers Before a Hike",
       "readTime": "1 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/82-hiking-check-points.png",
       "blocks": [
         {
           "kind": "step",
@@ -2911,6 +2915,7 @@
       "title": "A Check-In at the Truck Stop, Then Silence",
       "readTime": "2 min read",
       "character": "ArticleCora",
+      "hero": "https://anly.app/articles/img/39-night-rest-stop.png",
       "blocks": [
         {
           "kind": "paragraph",
