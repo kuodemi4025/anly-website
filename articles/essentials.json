@@ -1736,6 +1736,7 @@
       "title": "In This Big City, She's the Only One Waiting for You to Come Home",
       "readTime": "1 min read",
       "character": "ArticleCora",
+      "hero": "https://anly.app/articles/img/374-kitten-at-the-door.png",
       "blocks": [
         {
           "kind": "paragraph",
@@ -2043,6 +2044,7 @@
       "title": "If Something Happens to Me, Who Will Take Care of My Cat?",
       "readTime": "1 min read",
       "character": "ArticleMimi",
+      "hero": "https://anly.app/articles/img/78-cat-spare-key.png",
       "blocks": [
         {
           "kind": "paragraph",
@@ -2954,6 +2956,7 @@
       "title": "1 in 5 Employees Felt Lonely for Much of Yesterday",
       "readTime": "1 min read",
       "character": "ArticleMiu",
+      "hero": "https://anly.app/articles/img/94-working-from-home.png",
       "blocks": [
         {
           "kind": "bigNumber",
