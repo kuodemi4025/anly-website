@@ -1320,6 +1320,7 @@
       "title": "She Didn't Want to Worry Her Parents, So She Added Her Roommate as a Carer",
       "readTime": "1 min read",
       "character": "ArticleCora",
+      "hero": "https://anly.app/articles/img/27-roommate-soup.png",
       "blocks": [
         {
           "kind": "paragraph",
@@ -2449,6 +2450,7 @@
       "title": "63 Million People in the U.S. Are Caring for Family",
       "readTime": "1 min read",
       "character": "ArticleMiu",
+      "hero": "https://anly.app/articles/img/93-caring-walk.png",
       "blocks": [
         {
           "kind": "bigNumber",
@@ -2484,6 +2486,7 @@
       "title": "There Are About 18 Million Digital Nomads in the U.S.",
       "readTime": "1 min read",
       "character": "ArticleMiu",
+      "hero": "https://anly.app/articles/img/95-nomad-map.png",
       "blocks": [
         {
           "kind": "bigNumber",
