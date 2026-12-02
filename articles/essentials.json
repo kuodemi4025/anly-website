@@ -2816,6 +2816,7 @@
       "title": "1 in 6 People Worldwide Are Affected by Loneliness",
       "readTime": "1 min read",
       "character": "ArticleMiu",
+      "hero": "https://anly.app/articles/img/92-lonely-windows-city.png",
       "blocks": [
         {
           "kind": "bigNumber",
@@ -2851,6 +2852,7 @@
       "title": "Over 14 Million Older Adults Fall Every Year in the U.S.",
       "readTime": "1 min read",
       "character": "ArticleMiu",
+      "hero": "https://anly.app/articles/img/91-nana-safe-stairs.png",
       "blocks": [
         {
           "kind": "bigNumber",
@@ -2886,6 +2888,7 @@
       "title": "Once a Day or Every 12 Hours? Choosing the Right Check-In Frequency",
       "readTime": "1 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/96-checkin-hourglasses.png",
       "blocks": [
         {
           "kind": "step",
