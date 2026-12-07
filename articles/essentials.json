@@ -1,46 +1,6 @@
 {
   "articles": [
     {
-      "id": 25,
-      "publishOn": "2026-11-23",
-      "template": "story",
-      "tag": "STORY",
-      "title": "His Last Check-In Was 300 Yards Off the Trail",
-      "readTime": "3 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/25-off-the-trail.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Jake goes hiking every weekend. He lives alone in the city while his parents and sister live back home, so everyone knows he's mostly offline on Saturdays and Sundays. His family only asks one thing: check in on ANLY once he's off the trail."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Out on the mountain, Jake likes to check in at every rest stop with location sharing turned on, letting his family follow his progress without having to text."
-        },
-        {
-          "kind": "paragraph",
-          "text": "That Sunday, his last check-in came through at 2:40 PM—and then nothing. By 8:00 PM, there was still no \"back at the trailhead\" check-in. His sister texted with no reply; his mom's call went straight to voicemail. The family began debating whether to wait longer or call for help."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Then his sister opened ANLY and tapped his last check-in. The pin wasn't on the main trail—it was in a wooded ravine roughly 300 yards off course."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Without realizing it, Jake had followed a deer path off the main trail, so the \"rest stop\" where he checked in at 2:40 PM was already off route. By the time he realized he was lost, he had zero reception and a nearly dead battery."
-        },
-        {
-          "kind": "paragraph",
-          "text": "His family called Search and Rescue and shared the location of his last check-in. Instead of combing the entire mountain, rescuers headed straight to that area and found him within two hours—cold and exhausted, but uninjured."
-        },
-        {
-          "kind": "paragraph",
-          "text": "One check-in and one location pin narrowed an entire mountain search down to a few hundred yards."
-        }
-      ]
-    },
-    {
       "id": 40,
       "publishOn": "2026-11-23",
       "template": "story",
@@ -537,42 +497,6 @@
       ]
     },
     {
-      "id": 32,
-      "publishOn": "2026-12-02",
-      "template": "story",
-      "tag": "STORY",
-      "title": "His Car Broke Down Right Where Cell Service Ended",
-      "readTime": "1 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/32-end-of-signal.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Kevin goes solo camping several times a year. Living in Denver while his parents live in Colorado Springs, he knows his mom and dad don't expect constant updates—he simply checks in on ANLY with location sharing at every stop along the drive."
-        },
-        {
-          "kind": "paragraph",
-          "text": "On a mountain pass in Colorado, his last check-in was at 4:30 PM from a scenic overlook. Twenty minutes later, after driving past the last bar of cell service, his engine overheated and died completely. He pulled onto the narrow shoulder with zero signal as darkness closed in."
-        },
-        {
-          "kind": "paragraph",
-          "text": "He was supposed to check in from the campsite by 6:30 PM. By 8:00 PM, his mom had called twice with no luck."
-        },
-        {
-          "kind": "paragraph",
-          "text": "She opened ANLY and tapped his last check-in—pinned at that scenic overlook on the mountain highway. She called the local police and gave them the road name and his last known spot."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Just after 10:00 PM, a patrol car found Kevin bundled up in a sleeping bag in the driver's seat, roughly a mile past the overlook."
-        },
-        {
-          "kind": "paragraph",
-          "text": "\"They didn't have to search the whole mountain,\" his mom said. \"They only had to drive down one road.\""
-        }
-      ]
-    },
-    {
       "id": 363,
       "publishOn": "2026-12-02",
       "template": "story",
@@ -733,42 +657,6 @@
       ]
     },
     {
-      "id": 67,
-      "publishOn": "2026-12-04",
-      "template": "story",
-      "tag": "STORY",
-      "title": "Her Last Check-In Was at a Farm in Australia",
-      "readTime": "2 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/67-farm-in-australia.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Claire went to Australia on a working holiday, picking strawberries on a farm in Queensland. The nearest town was a forty-minute drive away, and cell reception was patchy. Her family back in California and her best friend Jenna chatted with her once a week."
-        },
-        {
-          "kind": "paragraph",
-          "text": "She promised her mom she would check in on ANLY every day after finishing work and keep location sharing on whenever she changed jobs."
-        },
-        {
-          "kind": "paragraph",
-          "text": "That week, after checking in at the farm, she didn't appear again. The next evening, Jenna received an alert. Calls wouldn't go through, and her messages went unread."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Jenna opened Claire's last check-in and saw the pinned location at the farm. She looked up the farm's name and called. The farm owner explained that Claire had injured her leg with farm equipment the day before and was rushed to the town hospital, losing her phone in the commotion."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Jenna called the hospital, spoke with Claire, and updated her family back home. Her mother said that night was the first time she felt her daughter wasn't so far away after all."
-        },
-        {
-          "kind": "paragraph",
-          "text": "When working alone abroad, your last check-in location is often the starting point for someone to find you."
-        }
-      ]
-    },
-    {
       "id": 360,
       "publishOn": "2026-12-04",
       "template": "story",
@@ -848,7 +736,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "One day, he noticed his dad's check-in location was always that same neighborhood park. Suddenly, he remembered his father teaching him how to ride a bicycle there every morning when he was a kid."
+          "text": "One day, it struck him that his dad always went to the same neighborhood park. Suddenly, he remembered his father teaching him how to ride a bicycle there every morning when he was a kid."
         },
         {
           "kind": "paragraph",
@@ -1149,86 +1037,6 @@
       ]
     },
     {
-      "id": 30,
-      "publishOn": "2026-12-11",
-      "template": "story",
-      "tag": "STORY",
-      "title": "Dad's Check-In Appeared at a Park He Had Never Visited Before",
-      "readTime": "2 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/30-dad-in-a-new-park.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Claire's dad was diagnosed with mild dementia last year. He still lives alone in Phoenix, takes his morning walk every day, and insists he's doing fine. Claire lives in Denver and calls him every Sunday."
-        },
-        {
-          "kind": "paragraph",
-          "text": "They agreed on one simple routine: Dad checks in on ANLY with location sharing on after every morning walk. To him, it was just a quick way to tell his daughter, \"I got my exercise in today.\""
-        },
-        {
-          "kind": "paragraph",
-          "text": "For months, the pin appeared in the exact same spot: the neighborhood park two blocks from his house."
-        },
-        {
-          "kind": "paragraph",
-          "text": "One Tuesday, instead of 8:00 AM, his check-in popped up at 11:00 AM—at a park across town, nearly three miles from home."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Claire called him right away. He sounded calm, just unsure which bus to take back. Keeping him on the line, she used another phone to call her cousin living nearby, who drove to the park and brought him home safely."
-        },
-        {
-          "kind": "paragraph",
-          "text": "\"He wasn't scared,\" Claire said. \"I was the one who was terrified. Knowing where he last checked in made all the difference.\""
-        },
-        {
-          "kind": "paragraph",
-          "text": "Soon after, they sat down with his doctor to plan extra support—a conversation that only happened because the location of a single check-in showed them things were changing."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "publishOn": "2026-12-11",
-      "template": "list",
-      "tag": "GOOD TO KNOW",
-      "title": "When Should You Turn On Location Sharing? 5 Everyday Scenarios",
-      "readTime": "2 min read",
-      "character": "ArticleWally",
-      "hero": "https://anly.app/articles/img/56-when-to-share-location.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "ANLY only records your location at the exact moment you check in—and you can turn it off anytime. Here are five moments when turning it on makes sense:"
-        },
-        {
-          "kind": "step",
-          "text": "Hiking or trail running: check in at the trailhead, the summit, and rest stops."
-        },
-        {
-          "kind": "step",
-          "text": "Solo road trips: check in when you head out, at rest areas, and once you arrive."
-        },
-        {
-          "kind": "step",
-          "text": "Arriving in an unfamiliar city or country: check in right after landing and when checking into your hotel."
-        },
-        {
-          "kind": "step",
-          "text": "Severe weather or natural disasters: if you evacuate or stay elsewhere, let everyone know where you're sheltering."
-        },
-        {
-          "kind": "step",
-          "text": "Heading home from a night shift: tap once when leaving work, and again when you walk through your front door."
-        },
-        {
-          "kind": "paragraph",
-          "text": "When you're just at home or the office, leaving location off is completely fine. Whether and when to share is always up to you."
-        }
-      ]
-    },
-    {
       "id": 365,
       "publishOn": "2026-12-11",
       "template": "list",
@@ -1345,46 +1153,6 @@
         {
           "kind": "paragraph",
           "text": "\"I didn't want to worry my parents,\" Olivia said. \"I never realized that staying silent was actually what scared them most.\""
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "publishOn": "2026-12-14",
-      "template": "story",
-      "tag": "STORY",
-      "title": "Her Last Check-In Was at a Beachfront Café",
-      "readTime": "3 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/51-seaside-cafe.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Yuki is a digital nomad spending six months in Bali, working from a local coworking space by day. Her parents back in California video-call once or twice a month. Alongside her parents, she added Tom—a friend she met at the coworking space—as a Carer."
-        },
-        {
-          "kind": "paragraph",
-          "text": "She made a habit of checking in every evening after work and turning on location sharing whenever she was out."
-        },
-        {
-          "kind": "paragraph",
-          "text": "That afternoon, she checked in at her favorite beachfront café, left her bag behind the counter, and went for a swim. The surf was rougher than usual, and a rip current pulled her out. A surf instructor managed to pull her back to shore, though she had swallowed a lot of water and was rushed to a nearby clinic—leaving her phone and bag back at the café."
-        },
-        {
-          "kind": "paragraph",
-          "text": "That evening, she missed her check-in. Tom got the alert and called with no answer. Tapping her afternoon check-in, he saw the pin right at that beachfront café. He rode his scooter over, where staff told him her bag was still there and that a foreign woman had been taken to the local clinic earlier."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Tom tracked down the clinic, stayed with her until late that night, and texted her parents in California: \"She's safe, and I'm right here with her.\""
-        },
-        {
-          "kind": "paragraph",
-          "text": "\"My parents are thousands of miles away,\" Yuki said, \"but my last check-in told the closest person where to find me.\""
-        },
-        {
-          "kind": "paragraph",
-          "text": "When living abroad alone, add a local friend as a Carer alongside your family."
         }
       ]
     },
@@ -1864,11 +1632,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "They have a simple agreement: every night after her shift, Megan checks in on ANLY with location sharing on as she leaves the hospital, and taps again once she gets home. Jordan usually wakes up to see both check-ins waiting."
+          "text": "They have a simple agreement: every night after her shift, Megan checks in on ANLY as she leaves the hospital, and taps again once she gets home. Jordan usually wakes up to see both check-ins waiting."
         },
         {
           "kind": "paragraph",
-          "text": "At 3:00 AM that morning, Jordan woke up and checked his phone out of habit. The first check-in was there—2:10 AM, Hospital Parking Lot. The second one wasn't. Her drive home only took twenty minutes."
+          "text": "At 3:00 AM that morning, Jordan woke up and checked his phone out of habit. The first check-in was there—2:10 AM, as she left the hospital. The second one wasn't. Her drive home only took twenty minutes."
         },
         {
           "kind": "paragraph",
@@ -2532,7 +2300,7 @@
         },
         {
           "kind": "step",
-          "text": "If you can't reach them, think about where they might be today. If they have location sharing on for their check-ins, look at where their last check-in was."
+          "text": "If you can't reach them, think about where they might be today and whether they mentioned any plans."
         },
         {
           "kind": "step",
@@ -2572,7 +2340,7 @@
         },
         {
           "kind": "step",
-          "text": "Ask if they want to turn on location sharing for their check-ins, and let them make the decision."
+          "text": "Pick a daily check-in time together, and let them make the decision."
         },
         {
           "kind": "step",
@@ -2632,7 +2400,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Aaron shoots documentary films about mountaineering. Before heading into remote areas, he always does the same thing: he posts his itinerary in his ANLY Room, noting the dates he will be without cell service and the name of his local guide. He also keeps his location sharing on for the entire trip."
+          "text": "Aaron shoots documentary films about mountaineering. Before heading into remote areas, he always does the same thing: he posts his itinerary in his ANLY Room, noting the dates he will be without cell service and the name of his local guide."
         },
         {
           "kind": "paragraph",
@@ -2672,7 +2440,7 @@
         },
         {
           "kind": "step",
-          "text": "Take a break every two hours and check in at the rest stop, and turn on location sharing for your check-ins if you need it."
+          "text": "Take a break every two hours and check in at the rest stop."
         },
         {
           "kind": "step",
@@ -2756,7 +2524,7 @@
         },
         {
           "kind": "step",
-          "text": "Decide when to turn on location sharing for your check-ins, like before a hike, a border crossing, or a long drive."
+          "text": "Decide when to check in more often, like on a hike, at a border crossing, or on a long drive."
         },
         {
           "kind": "step",
@@ -2800,7 +2568,7 @@
         },
         {
           "kind": "step",
-          "text": "Check in at the trailhead, at the summit, and when you're back down, and turn on location sharing for your check-ins if you need it."
+          "text": "Check in at the trailhead, at the summit, and when you're back down."
         },
         {
           "kind": "paragraph",
@@ -2913,42 +2681,6 @@
         {
           "kind": "paragraph",
           "text": "There's no single right answer for how often to check in. The best frequency is the one you can keep up with consistently."
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "publishOn": "2027-04-05",
-      "template": "story",
-      "tag": "STORY",
-      "title": "A Check-In at the Truck Stop, Then Silence",
-      "readTime": "2 min read",
-      "character": "ArticleCora",
-      "hero": "https://anly.app/articles/img/39-night-rest-stop.png",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "David drives a long-haul truck on the night shift, usually making the round trip between Dallas and Houston."
-        },
-        {
-          "kind": "paragraph",
-          "text": "His wife, Sarah, is mostly asleep while he works, so they rarely talk during his shift. They have a routine: he checks in on ANLY when he takes a break at a truck stop, with location sharing on for his check-ins. Once he arrives at the freight terminal, he texts her, \"I'm here.\""
-        },
-        {
-          "kind": "paragraph",
-          "text": "Sarah sets an alarm for 4:00 a.m. to quickly check her phone. That night, a check-in appeared at 1:50 a.m. at a rest area near Centerville. But the \"I'm here\" text never came. By 4:30 a.m., she had called four times with no answer."
-        },
-        {
-          "kind": "paragraph",
-          "text": "She called the state highway patrol and gave them the name of the rest area from his last check-in. Troopers found his truck still parked there. David was in the driver's seat, sweating and clutching his chest, feeling so unwell that he couldn't even reach his phone on the dashboard."
-        },
-        {
-          "kind": "paragraph",
-          "text": "He was taken to a nearby hospital. The doctor told him that getting medical help early was crucial."
-        },
-        {
-          "kind": "paragraph",
-          "text": "\"I always thought the check-ins were just to help me sleep peacefully,\" Sarah said. \"That night, that one check-in told me exactly where to start looking.\""
         }
       ]
     },
