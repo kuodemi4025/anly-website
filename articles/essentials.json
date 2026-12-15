@@ -8,6 +8,7 @@
       "title": "New to ANLY? Get started in 3 steps",
       "readTime": "2 min read",
       "character": "ArticleWally",
+      "hero": "https://anly.app/articles/img/559-first-time-tutorial.png",
       "blocks": [
         {
           "kind": "paragraph",
