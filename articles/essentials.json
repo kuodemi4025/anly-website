@@ -1,6 +1,85 @@
 {
   "articles": [
     {
+      "id": 559,
+      "publishOn": "2026-12-15",
+      "template": "list",
+      "tag": "GOOD TO KNOW",
+      "title": "New to ANLY? Get started in 3 steps",
+      "readTime": "2 min read",
+      "character": "ArticleWally",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Just opened ANLY and not sure where to start? It only takes 3 steps."
+        },
+        {
+          "kind": "step",
+          "text": "Add a friend\nGo to your Profile and tap ADD FRIEND.\n• If your friend is right next to you: tap SCAN and point your camera at their QR code. They can find it in their Profile → MY QR CODE.\n• If your friend isn't nearby: tap TYPE and enter their username. It's their username, not their name.\n• Or tap \"Send an invite link instead\" and send them the link."
+        },
+        {
+          "kind": "step",
+          "text": "Ask them to be your Carer\nWhen your friend accepts, the app asks: \"Ask them to be your Carer?\" Just tap \"Ask\" with their name, like \"Ask Sam.\"\nTo add more Carers later: on Home, tap CARER, then MANAGE ›, then +. You can type their username, tap Scan QR, or pick a friend from your list.\nYou can have more than one Carer: family, friends, a neighbor who lives close by. The more people you add, the more likely someone notices if something's wrong.\nIf someone asks you to be their Carer, open Notifications and tap the check mark to accept."
+        },
+        {
+          "kind": "step",
+          "text": "Check in once a day\nOn Home, tap Wally (the little drop). All your Carers see that you checked in today.\nIf you miss your check-in, ANLY gently lets your Carers know. You can choose how long ANLY waits in the CHECK-IN SETTING card on your Profile."
+        },
+        {
+          "kind": "paragraph",
+          "text": "When you're someone's Carer: On Home, tap CARING to see whether they've checked in today. If they haven't, tap NUDGE to give them a gentle reminder."
+        },
+        {
+          "kind": "paragraph",
+          "text": "One tap a day, and everyone who cares about you knows you're OK."
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "publishOn": "2026-12-12",
+      "template": "list",
+      "tag": "GOOD TO KNOW",
+      "title": "5 Things You Can Do When Someone Adds You as a Carer",
+      "readTime": "2 min read",
+      "character": "ArticleMimi",
+      "hero": "https://anly.app/articles/img/422-carer-five-things.png",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When a friend or family member adds you as a Carer, what they're really saying is: \"If I don't show up one day, I hope you'll notice.\""
+        },
+        {
+          "kind": "paragraph",
+          "text": "It's a sign of trust, not a job. You don't need to monitor them every day, and you don't need to interrogate them every time you talk. Doing these 5 small things is enough to give them peace of mind."
+        },
+        {
+          "kind": "step",
+          "text": "Know their general routine\nYou don't need to know everything, just a few broad strokes: Do they live alone? When do they usually check in? Is there someone nearby who can help in a pinch? If you ever get an alert, this is the information you'll need first."
+        },
+        {
+          "kind": "step",
+          "text": "Save the number of someone who lives nearby\nYou might live far away. Ask them: If someone needs to go check on your place, who can I call? It could be a roommate, a neighbor, a coworker, or a relative nearby. Saving their number now is much faster than scrambling to find it later."
+        },
+        {
+          "kind": "step",
+          "text": "When you get an alert, reach out before you panic\nThere are many reasons for a missed check-in: oversleeping, a dead phone battery, or simply forgetting. Call or text them first. If you can't reach them, ask that nearby person to go check. If you believe it's a true emergency, call 911."
+        },
+        {
+          "kind": "step",
+          "text": "Ask who else is a Carer\nPeople usually have several Carers—family, friends, or coworkers. Knowing who else is on the list helps you divide and conquer if an alert goes out. One person can call, another can contact the neighbor, so you aren't all just waiting for someone else to make the first move."
+        },
+        {
+          "kind": "step",
+          "text": "Show you care in small ways\nWhen you see they've checked in, occasionally leave a quick message or a heart in your Room. You don't have to do it every day—just enough to let them know: I see you."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Being added as a Carer isn't a burden. It's someone telling you, \"I trust you.\""
+        }
+      ]
+    },
+    {
       "id": 40,
       "publishOn": "2026-11-23",
       "template": "story",
@@ -130,7 +209,7 @@
     },
     {
       "id": 5,
-      "publishOn": "2026-11-25",
+      "publishOn": "2026-12-14",
       "template": "story",
       "tag": "STORY",
       "title": "The Very First App Grandpa Learned to Use",
@@ -1122,7 +1201,7 @@
     },
     {
       "id": 27,
-      "publishOn": "2026-12-14",
+      "publishOn": "2026-12-11",
       "template": "story",
       "tag": "STORY",
       "title": "She Didn't Want to Worry Her Parents, So She Added Her Roommate as a Carer",
@@ -1158,7 +1237,7 @@
     },
     {
       "id": 59,
-      "publishOn": "2026-12-14",
+      "publishOn": "2026-12-11",
       "template": "note",
       "tag": "A LITTLE NOTE",
       "title": "\"Text Me When You Get Home\" Is the Shortest Way to Say \"I Love You\"",
@@ -1190,7 +1269,7 @@
     },
     {
       "id": 70,
-      "publishOn": "2026-12-14",
+      "publishOn": "2026-12-11",
       "template": "story",
       "tag": "STORY",
       "title": "Los Angeles and Seoul: A Good Morning Seventeen Hours Apart",
@@ -2178,7 +2257,7 @@
     },
     {
       "id": 62,
-      "publishOn": "2026-12-30",
+      "publishOn": "2026-12-13",
       "template": "list",
       "tag": "GOOD TO KNOW",
       "title": "What Happens If You Forget to Check In?",
