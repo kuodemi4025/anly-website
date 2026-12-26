@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anly</title>
+  <!-- GitHub Pages serves this for every unknown path. Invite links
+       (anly.app/add/<id>) open the Anly app when it's installed; for
+       everyone else this page explains how to get Anly. -->
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .invite { max-width: 520px; margin: 0 auto; padding: 72px 24px 96px; text-align: center; }
+    .invite h1 { margin-bottom: 16px; }
+    .invite p { font-size: 18px; line-height: 1.6; }
+    .invite .btn { display: inline-block; margin-top: 28px; padding: 14px 32px; border-radius: 999px;
+                   background: #33416B; color: #fff; font-weight: 600; text-decoration: none; }
+    .invite .small { margin-top: 20px; font-size: 14px; opacity: .65; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="/"><img class="wordmark" src="/assets/anly-logo-black.png" alt="Anly" /></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="invite" id="invite" hidden>
+      <h1 data-en="Your friend invited you to be a Carer 💛" data-zh="你的朋友邀請你當守護者 💛"></h1>
+      <p data-en="Download Anly first. Once it's open, tap this link again to add your friend straight away."
+         data-zh="先下載 Anly，打開後再點一次這個連結，就能直接加對方。"></p>
+      <a class="btn" href="https://testflight.apple.com/join/gq1ycSsN" data-en="Download Anly" data-zh="下載 Anly"></a>
+      <p class="small" data-en="Anly is free. No phone number needed." data-zh="Anly 免費，不需要手機號碼。"></p>
+    </section>
+
+    <section class="invite" id="notfound" hidden>
+      <h1 data-en="Page not found" data-zh="找不到這個頁面"></h1>
+      <a class="btn" href="/" data-en="Go to anly.app" data-zh="回到 anly.app"></a>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var isInvite = /^\/add\/[^/]+\/?$/.test(location.pathname);
+      var zh = /^zh/i.test(navigator.language || "");
+      document.documentElement.lang = zh ? "zh-Hant" : "en";
+      var section = document.getElementById(isInvite ? "invite" : "notfound");
+      section.hidden = false;
+      section.querySelectorAll("[data-en]").forEach(function (el) {
+        el.textContent = zh ? el.getAttribute("data-zh") : el.getAttribute("data-en");
+      });
+      if (isInvite) document.title = zh ? "邀請你當守護者 — Anly" : "Be my Carer — Anly";
+    })();
+  </script>
+</body>
+</html>

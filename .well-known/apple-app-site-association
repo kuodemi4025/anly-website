@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["VSZWNPA2BB.app.anly.ios"],
+        "components": [
+          { "/": "/add/*", "comment": "Invite links: anly.app/add/<contact id> opens the sender's profile in Anly" }
+        ]
+      }
+    ]
+  }
+}
